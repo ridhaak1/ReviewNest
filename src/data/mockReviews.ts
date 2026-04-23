@@ -1,0 +1,48 @@
+export interface Review {
+  _id: string;
+  platform: string;
+  author: string;
+  rating: number;
+  text: string;
+  date: string;
+  replied: boolean;
+  isNegative: boolean;
+}
+
+export const MOCK_REVIEWS: Review[] = [
+  { _id: "m1",  platform: "google",   author: "Sarah Johnson",    rating: 5, text: "Absolutely amazing experience! The food was outstanding and the service was impeccable. Will definitely be coming back soon.", date: "2026-04-10T14:30:00Z", replied: true,  isNegative: false },
+  { _id: "m2",  platform: "google",   author: "James Williams",   rating: 5, text: "Best restaurant in the city! The ambiance is wonderful and every dish we tried was perfectly prepared. Highly recommend the seafood pasta.", date: "2026-04-08T11:00:00Z", replied: false, isNegative: false },
+  { _id: "m3",  platform: "facebook", author: "Marie Dubois",     rating: 5, text: "Exceptional dining experience. The chef clearly puts passion into every dish. We celebrated our anniversary here and it was perfect.", date: "2026-04-06T19:00:00Z", replied: true,  isNegative: false },
+  { _id: "m4",  platform: "google",   author: "Ahmed Hassan",     rating: 5, text: "Incredible place! Staff is friendly and attentive, food is delicious. The desserts are to die for. 10/10 would recommend.", date: "2026-04-05T13:00:00Z", replied: false, isNegative: false },
+  { _id: "m5",  platform: "google",   author: "Emma Thompson",    rating: 5, text: "Wow, just wow! Everything from the moment we walked in was perfect. The manager even came to check on us personally.", date: "2026-04-03T20:00:00Z", replied: true,  isNegative: false },
+  { _id: "m6",  platform: "google",   author: "Luca Rossi",       rating: 4, text: "Great food and nice atmosphere. Service was a bit slow on a busy Friday night but the food more than made up for it.", date: "2026-04-01T18:30:00Z", replied: false, isNegative: false },
+  { _id: "m7",  platform: "facebook", author: "Sofia Martinez",   rating: 4, text: "Really enjoyed our visit. The pizza was amazing and the wine selection is impressive. Slightly pricey but absolutely worth it.", date: "2026-03-29T21:00:00Z", replied: false, isNegative: false },
+  { _id: "m8",  platform: "google",   author: "David Chen",       rating: 4, text: "Solid dining experience. The pasta dishes are excellent. Parking can be tricky on weekends though.", date: "2026-03-27T12:00:00Z", replied: true,  isNegative: false },
+  { _id: "m9",  platform: "google",   author: "Anna Kowalski",    rating: 4, text: "Lovely place with great food. The brunch menu is fantastic. Will be coming back with friends for sure.", date: "2026-03-25T11:00:00Z", replied: false, isNegative: false },
+  { _id: "m10", platform: "facebook", author: "Thomas Müller",    rating: 4, text: "Good food, nice staff. The only downside was the noise level was quite high during our visit. Would still recommend.", date: "2026-03-23T19:30:00Z", replied: true,  isNegative: false },
+  { _id: "m11", platform: "google",   author: "Laura Petit",      rating: 3, text: "Decent restaurant. Nothing extraordinary but nothing bad either. Food was okay, service was average.", date: "2026-03-20T13:00:00Z", replied: false, isNegative: false },
+  { _id: "m12", platform: "google",   author: "Michael Brown",    rating: 3, text: "Mixed experience. Some dishes were great, others mediocre. The steak was overcooked. Might give it another chance.", date: "2026-03-18T20:00:00Z", replied: true,  isNegative: false },
+  { _id: "m13", platform: "facebook", author: "Fatima Al-Said",   rating: 3, text: "Average visit. Waited 30 minutes for our table despite having a reservation. Food was decent when it finally arrived.", date: "2026-03-15T18:00:00Z", replied: false, isNegative: false },
+  { _id: "m14", platform: "google",   author: "Pierre Laurent",   rating: 3, text: "It was okay. Not as good as the reviews suggested. The appetizers were nice but main courses were disappointing.", date: "2026-03-12T21:00:00Z", replied: false, isNegative: false },
+  { _id: "m15", platform: "google",   author: "Elena Volkov",     rating: 3, text: "The location is great and the decor is nice. Service needs improvement. Will probably try once more.", date: "2026-03-10T19:00:00Z", replied: true,  isNegative: false },
+  { _id: "m16", platform: "google",   author: "Robert Taylor",    rating: 2, text: "Disappointing experience. Waited an hour for food, the soup was cold, and the waiter was rude. Expected much better.", date: "2026-03-08T20:30:00Z", replied: false, isNegative: true  },
+  { _id: "m17", platform: "facebook", author: "Isabella Ferrari", rating: 2, text: "Very average for the price. Paid €80 for two and left hungry. The portions have gotten much smaller recently.", date: "2026-03-06T13:00:00Z", replied: true,  isNegative: true  },
+  { _id: "m18", platform: "google",   author: "Kevin O'Brien",    rating: 2, text: "Not impressed. The pasta was undercooked and I had to send it back. Manager didn't even apologize properly.", date: "2026-03-04T21:00:00Z", replied: false, isNegative: true  },
+  { _id: "m19", platform: "google",   author: "Natalie Berg",     rating: 1, text: "Terrible! Found a hair in my food and the staff acted like it was no big deal. Absolutely disgusting. Will never return.", date: "2026-03-02T20:00:00Z", replied: true,  isNegative: true  },
+  { _id: "m20", platform: "facebook", author: "Marco Bianchi",    rating: 1, text: "Worst dining experience I've had in years. Food was cold, service was non-existent, and the bill was wrong. Avoid.", date: "2026-02-28T19:00:00Z", replied: false, isNegative: true  },
+  { _id: "m21", platform: "google",   author: "Amelia Watson",    rating: 5, text: "Came here for my birthday and had the best time. The staff surprised me with a complimentary dessert. So thoughtful!", date: "2026-02-25T21:00:00Z", replied: true,  isNegative: false },
+  { _id: "m22", platform: "google",   author: "Oliver Schmidt",   rating: 5, text: "Top-notch everything. From the bread basket to the dessert, every bite was memorable. This is our new favourite spot.", date: "2026-02-22T20:00:00Z", replied: false, isNegative: false },
+  { _id: "m23", platform: "facebook", author: "Yasmine Karim",    rating: 5, text: "Absolutely loved it! The chef's special was out of this world. Friendly staff and a beautiful atmosphere.", date: "2026-02-20T18:00:00Z", replied: true,  isNegative: false },
+  { _id: "m24", platform: "google",   author: "Nicolas Dupont",   rating: 4, text: "Very good restaurant. The menu changes seasonally which I appreciate. Had the lamb last time and it was perfect.", date: "2026-02-18T13:00:00Z", replied: false, isNegative: false },
+  { _id: "m25", platform: "google",   author: "Hannah Fischer",   rating: 4, text: "Enjoyed our evening here. Good food, reasonable prices. The cocktail menu is excellent. Just wish the tables weren't so close together.", date: "2026-02-15T21:00:00Z", replied: true,  isNegative: false },
+  { _id: "m26", platform: "facebook", author: "Carlos Rivera",    rating: 3, text: "Went on a Sunday. Service was stretched thin but the food quality held up. Three stars for now, may revisit.", date: "2026-02-12T14:00:00Z", replied: false, isNegative: false },
+  { _id: "m27", platform: "google",   author: "Sandra Johansson", rating: 2, text: "My steak was overcooked despite ordering medium-rare. Staff took 20 minutes to acknowledge the problem. Not acceptable.", date: "2026-02-10T20:00:00Z", replied: false, isNegative: true  },
+  { _id: "m28", platform: "google",   author: "Rami Nasser",      rating: 1, text: "Shocking quality for the price. The fish was clearly not fresh. I got sick afterwards. Health inspector should visit.", date: "2026-02-08T21:00:00Z", replied: false, isNegative: true  },
+  { _id: "m29", platform: "google",   author: "Claire Bernard",   rating: 5, text: "Perfect date night spot! The lighting, music, and food all came together beautifully. We'll be back for special occasions.", date: "2026-02-05T20:00:00Z", replied: false, isNegative: false },
+  { _id: "m30", platform: "facebook", author: "Ahmad Karimi",     rating: 4, text: "Really great food, especially the mezze platter. Service was friendly and fast. Good value for money.", date: "2026-02-02T19:00:00Z", replied: true,  isNegative: false },
+  { _id: "m31", platform: "google",   author: "Giulia Conti",     rating: 5, text: "I've been coming here for 3 years and it never disappoints. The risotto is always perfect. Loyal customer for life!", date: "2026-01-30T13:00:00Z", replied: true,  isNegative: false },
+  { _id: "m32", platform: "google",   author: "Ben Walker",       rating: 3, text: "It's fine. Nothing special about the food but nothing terrible either. Nice spot for a quick lunch.", date: "2026-01-28T12:00:00Z", replied: false, isNegative: false },
+  { _id: "m33", platform: "facebook", author: "Layla Ahmed",      rating: 4, text: "Loved the vegan options! Finally a place that takes dietary requirements seriously. The cauliflower steak was divine.", date: "2026-01-25T19:00:00Z", replied: false, isNegative: false },
+  { _id: "m34", platform: "google",   author: "Patrick Murphy",   rating: 2, text: "Service has really gone downhill. Used to love this place but our last two visits have been subpar. Hoping they improve.", date: "2026-01-22T21:00:00Z", replied: true,  isNegative: true  },
+  { _id: "m35", platform: "google",   author: "Mei Lin",          rating: 5, text: "Fantastic! The dim sum brunch on Sundays is a hidden gem. Make sure to book in advance as it fills up fast.", date: "2026-01-20T11:00:00Z", replied: false, isNegative: false },
+];
