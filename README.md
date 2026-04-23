@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="public/mainlogo.png" alt="ReviewNest Logo" width="180" />
   <h1>ReviewNest</h1>
   <p>Beheer al je online reviews op één plek — dashboard, alerts en rapporten voor lokale ondernemers.</p>
 
